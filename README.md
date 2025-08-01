@@ -1,0 +1,2 @@
+# ANKARAYANIYOR
+lütfen ankaraa dokunma 😔🌧️😭
